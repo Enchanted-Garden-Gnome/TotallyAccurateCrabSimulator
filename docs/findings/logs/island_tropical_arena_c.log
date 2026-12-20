@@ -1,0 +1,62 @@
+ready after 1 tries
+ISLAND lobby-before map /Game/Island/Persistent | island 0 type 1 biome 1 match 1 timeLeft 0 wave 0 | natural enemies 2 | LM true | pawn true
+TRAVEL unload Lobby, load Tropical_Arena_C (engine level streaming, no game callback)
+STREAM t=1s island level true loaded true visible true | lobby level true loaded false
+ARRIVED: Tropical_Arena_C visible after 1 s
+ISLAND arrived map /Game/Island/Persistent | island 0 type 1 biome 1 match 1 timeLeft 0 wave 0 | natural enemies 0 | LM true | pawn true
+PAWN at 6388 1000 -948 (5 s)
+ISLAND after 5 s map /Game/Island/Persistent | island 0 type 1 biome 1 match 1 timeLeft 0 wave 0 | natural enemies 0 | LM true | pawn true
+PAWN at 6388 1000 -948 (9 s)
+ISLAND after 10 s map /Game/Island/Persistent | island 0 type 1 biome 1 match 1 timeLeft 0 wave 0 | natural enemies 0 | LM true | pawn true
+ARMY spawned 8 enemies
+START native teams in /Game/Island/Tropical/Arena/Tropical_Arena_C (max 60 s, stalemate after 20 s without damage)
+JOIN team 1 Crab#1 hp 15
+JOIN team 1 Crab#2 hp 30
+JOIN team 1 Crab#3 hp 15
+JOIN team 1 Crab#4 hp 15
+JOIN team 1 Crab#5 hp 15
+JOIN team 2 Fire Ant#6 hp 250
+JOIN team 2 Fire Ant#7 hp 250
+JOIN team 2 Fire Ant#8 hp 250
+REPORT t=0s alive 8 native-retargets 0 player hp 250
+  T1 Crab#1                   hp     15 buff 0 tgt Fire Ant#6               d  1261 act -
+  T1 Crab#2                   hp     30 buff 3 tgt Fire Ant#7               d  1275 act -
+  T1 Crab#3                   hp     15 buff 0 tgt Fire Ant#8               d  1264 act -
+  T1 Crab#4                   hp     15 buff 0 tgt Fire Ant#8               d  1255 act -
+  T1 Crab#5                   hp     15 buff 0 tgt Fire Ant#8               d  1272 act -
+  T2 Fire Ant#6               hp    250 buff 9 tgt Crab#1                   d  1261 act -
+  T2 Fire Ant#7               hp    250 buff 0 tgt Crab#2                   d  1275 act -
+  T2 Fire Ant#8               hp    250 buff 0 tgt Crab#3                   d  1264 act -
+ISLAND during map /Game/Island/Persistent | island 0 type 1 biome 1 match 1 timeLeft 0 wave 0 | natural enemies 0 | LM true | pawn true
+DEAD T1 Crab#1 eliminated by Fire Ant#7
+REPORT t=3s alive 4 native-retargets 0 player hp 250
+  T1 Crab#3                   hp     15 buff 0 tgt Fire Ant#8               d   556 act -
+  T2 Fire Ant#6               hp    220 buff 9 tgt Crab#2                   d  1801 act FireAnt_PiercingWave
+  T2 Fire Ant#7               hp    145 buff 0 tgt Crab#2                   d  1375 act FireAnt_Arc
+  T2 Fire Ant#8               hp    128 buff 0 tgt Crab#3                   d   556 act FireAnt_Arc
+ISLAND during map /Game/Island/Persistent | island 0 type 1 biome 1 match 1 timeLeft 0 wave 0 | natural enemies 0 | LM true | pawn true
+DEAD T1 Crab#2 eliminated by Fire Ant#6
+DEAD T1 Crab#4 eliminated by Fire Ant#7
+DEAD T1 Crab#5 eliminated by Fire Ant#7
+REPORT t=6s alive 4 native-retargets 0 player hp 250
+  T1 Crab#3                   hp      9 buff 0 tgt Fire Ant#8               d   829 act Crab_Melee_R
+  T2 Fire Ant#6               hp    164 buff 9 tgt Crab#3                   d  3611 act -
+  T2 Fire Ant#7               hp    145 buff 0 tgt Crab#3                   d  2838 act FireAnt_PiercingWave
+  T2 Fire Ant#8               hp     14 buff 0 tgt Crab#3                   d   829 act -
+ISLAND during map /Game/Island/Persistent | island 0 type 1 biome 1 match 1 timeLeft 0 wave 0 | natural enemies 0 | LM true | pawn true
+DEAD T1 Crab#3 eliminated by Fire Ant#8
+DEAD T2 Fire Ant#8 eliminated by Crab#3
+REPORT t=9s alive 2 native-retargets 0 player hp 250
+  T2 Fire Ant#6               hp    164 buff 9 tgt none                     d    -1 act -
+  T2 Fire Ant#7               hp    145 buff 0 tgt none                     d    -1 act -
+ISLAND during map /Game/Island/Persistent | island 0 type 1 biome 1 match 1 timeLeft 0 wave 0 | natural enemies 0 | LM true | pawn true
+REPORT t=11s alive 2 native-retargets 0 player hp 250
+  T2 Fire Ant#6               hp    164 buff 9 tgt none                     d    -1 act -
+  T2 Fire Ant#7               hp    145 buff 0 tgt none                     d    -1 act -
+RETURN unload Tropical_Arena_C, load Lobby
+RETURNED lobby visible true after 1 s | island still loaded false | portals: BP_Portal_NewRun_C_2147481645, BP_Portal_Holdout_2, BP_Portal_Arcade_2 | pawn at 6388 1000 141
+ISLAND back in lobby map /Game/Island/Persistent | island 0 type 1 biome 1 match 1 timeLeft 0 wave 0 | natural enemies 2 | LM true | pawn true
+SUMMARY after 17 s: deaths T1 5, T2 1 | kills by other team 6, by own team 0, self 0, unknown 0
+SUMMARY targets: 12 enemy samples, targeting the player 0, no target 4 (native mod)
+SUMMARY movement: 8 enemies moved 2181 units on average (horizontal) in arena /Game/Island/Tropical/Arena/Tropical_Arena_C
+DONE team 2 won (2 left)

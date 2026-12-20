@@ -1,0 +1,24 @@
+ready after 1 tries
+console: t.MaxFPS 0
+island 1, dilation now 20.00, enemies 5
+DIAG 0.5s dil 20.00 match 3 enemies alive 20 objs 22 elims 0 z [1106 997 990 1107]
+DIAG 1.0s dil 20.00 match 3 enemies alive 16 objs 22 elims 0 z [1101 1106 1098 1091]
+DIAG 1.5s dil 20.00 match 3 enemies alive 15 objs 22 elims 0 z [1103 1101 1096 1109]
+DIAG 2.0s dil 20.00 match 3 enemies alive 15 objs 22 elims 0 z [1108 1105 1090 1092]
+DIAG 2.5s dil 20.00 match 3 enemies alive 15 objs 22 elims 0 z [1089 1107 1119 1101]
+DIAG 3.0s dil 20.00 match 3 enemies alive 15 objs 22 elims 0 z [1104 1118 1105 1120]
+DIAG 3.5s dil 20.00 match 3 enemies alive 15 objs 22 elims 0 z [1102 1097 1101 1105]
+DIAG 4.0s dil 20.00 match 3 enemies alive 15 objs 22 elims 0 z [1103 1106 1102 1105]
+DIAG 4.5s dil 20.00 match 3 enemies alive 15 objs 22 elims 0 z [1104 1108 1103 1096]
+DIAG 5.0s dil 20.00 match 3 enemies alive 15 objs 22 elims 0 z [1096 1092 1097 1108]
+DIAG 5.5s dil 20.00 match 3 enemies alive 15 objs 22 elims 0 z [1107 1098 1104 1091]
+DIAG 6.0s dil 20.00 match 3 enemies alive 15 objs 22 elims 0 z [1105 1106 1105 1095]
+DIAG 6.5s dil 20.00 match 3 enemies alive 15 objs 22 elims 0 z [1103 1102 1098 1109]
+DIAG 7.0s dil 20.00 match 3 enemies alive 15 objs 22 elims 0 z [1104 1099 1102 1101]
+DIAG 7.5s dil 20.00 match 3 enemies alive 15 objs 22 elims 0 z [1091 1107 1098 1106]
+START dilation 20
+DIAG 8.0s dil 20.00 match 3 enemies alive 15 objs 22 elims 0 z [1101 1102 1098 1102]
+SAMPLE wall 5 game 13.55 real 5.66 dt 0.0007 enemies 0 hp 250 island 1 dil 1.00 match 4 timeLeft 0
+SAMPLE wall 10 game 19.05 real 10.66 dt 0.0005 enemies 0 hp 250 island 1 dil 1.00 match 4 timeLeft 0
+RESULT dilation 20 wall 10 s game 19.1 s engine-real 10.7 s speed 1.91x real-per-wall 1.07
+DONE 1.91

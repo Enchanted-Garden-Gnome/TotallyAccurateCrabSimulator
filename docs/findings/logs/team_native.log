@@ -1,0 +1,112 @@
+ready after 1 tries
+island 1 - waiting 6 s for spawns
+START native teams (max 180 s, stalemate after 20 s without damage)
+JOIN team 1 Crab#1 hp 37
+JOIN team 2 Crab#2 hp 37
+JOIN team 1 Crab#3 hp 75
+JOIN team 2 Crab#4 hp 37
+JOIN team 1 Crab#5 hp 37
+JOIN team 2 Crab#6 hp 37
+JOIN team 1 Crab#7 hp 37
+JOIN team 2 Crab#8 hp 37
+JOIN team 1 Crab#9 hp 37
+JOIN team 2 Crab#10 hp 37
+JOIN team 1 Crab#11 hp 37
+JOIN team 2 Crab#12 hp 37
+JOIN team 1 Crab#13 hp 37
+JOIN team 2 Crab#14 hp 37
+JOIN team 1 Crab#15 hp 37
+JOIN team 2 Crab#16 hp 37
+JOIN team 1 Crab#17 hp 37
+JOIN team 2 Crab#18 hp 37
+JOIN team 1 Crab#19 hp 37
+JOIN team 2 Crab#20 hp 37
+JOIN team 1 Blocker Crab#21 hp 112
+JOIN team 2 Slug#22 hp 75
+JOIN team 1 Slug#23 hp 75
+JOIN team 2 Slug#24 hp 75
+JOIN team 1 Slug#25 hp 75
+JOIN team 2 Slug#26 hp 149
+JOIN team 1 Slug#27 hp 75
+REPORT t=0s alive 27 native-retargets 0 player hp 250
+  T1 Crab#1                   hp     37 tgt PLAYER                   d  9876 act -
+  T2 Crab#2                   hp     37 tgt PLAYER                   d 10344 act -
+  T1 Crab#3                   hp     75 tgt PLAYER                   d  9931 act -
+  T2 Crab#4                   hp     37 tgt PLAYER                   d  4128 act -
+  T1 Crab#5                   hp     37 tgt PLAYER                   d  8651 act -
+  T2 Crab#6                   hp     37 tgt PLAYER                   d  9444 act -
+  T1 Crab#7                   hp     37 tgt PLAYER                   d  4994 act -
+  T2 Crab#8                   hp     37 tgt PLAYER                   d  9729 act -
+  T1 Crab#9                   hp     37 tgt PLAYER                   d 12014 act -
+  T2 Crab#10                  hp     37 tgt PLAYER                   d 10391 act -
+  T1 Crab#11                  hp     37 tgt PLAYER                   d 11106 act -
+  T2 Crab#12                  hp     37 tgt PLAYER                   d 10874 act -
+  T1 Crab#13                  hp     37 tgt PLAYER                   d 10955 act -
+  T2 Crab#14                  hp     37 tgt PLAYER                   d  7385 act -
+  T1 Crab#15                  hp     37 tgt PLAYER                   d  7541 act -
+  T2 Crab#16                  hp     37 tgt PLAYER                   d 13704 act -
+  T1 Crab#17                  hp     37 tgt PLAYER                   d 13838 act -
+  T2 Crab#18                  hp     37 tgt PLAYER                   d  8475 act -
+  T1 Crab#19                  hp     37 tgt PLAYER                   d 13270 act -
+  T2 Crab#20                  hp     37 tgt PLAYER                   d 15399 act -
+  T1 Blocker Crab#21          hp    112 tgt PLAYER                   d 14285 act -
+  T2 Slug#22                  hp     75 tgt PLAYER                   d  1424 act Slug_ProximityExplode
+  T1 Slug#23                  hp     75 tgt PLAYER                   d 10367 act -
+  T2 Slug#24                  hp     75 tgt PLAYER                   d  8240 act -
+  T1 Slug#25                  hp     75 tgt PLAYER                   d  7201 act -
+  T2 Slug#26                  hp    149 tgt PLAYER                   d 10235 act -
+  T1 Slug#27                  hp     75 tgt PLAYER                   d  6465 act -
+DEAD T2 Crab#16 eliminated by Blocker Crab#21
+DEAD T2 Slug#22 eliminated by Slug#22
+DEAD T2 Crab#4 eliminated by Slug#27
+DEAD T2 Crab#8 eliminated by Crab#13
+DEAD T2 Crab#12 eliminated by Crab#11
+DEAD T1 Crab#13 eliminated by Crab#6
+DEAD T2 Crab#14 eliminated by Slug#27
+DEAD T1 Crab#15 eliminated by Crab#14
+DEAD T2 Crab#18 eliminated by Slug#27
+DEAD T1 Slug#27 eliminated by Crab#4
+DEAD T1 Crab#5 eliminated by Crab#6
+REPORT t=3s alive 11 native-retargets 0 player hp 250
+  T2 Crab#2                   hp     37 tgt Crab#1                   d  1064 act -
+  T1 Crab#3                   hp     75 tgt Slug#26                  d  1315 act -
+  T1 Crab#7                   hp     37 tgt Crab#10                  d   839 act Crab_Melee_L
+  T1 Crab#9                   hp     37 tgt Slug#26                  d  1507 act -
+  T1 Crab#17                  hp     37 tgt Slug#26                  d  2300 act -
+  T1 Crab#19                  hp     37 tgt Crab#6                   d  1138 act Crab_Melee_L
+  T2 Crab#20                  hp     37 tgt Crab#19                  d  2563 act -
+  T1 Blocker Crab#21          hp    112 tgt Slug#24                  d  4809 act -
+  T1 Slug#23                  hp     75 tgt Slug#24                  d   229 act Slug_ProximityExplode
+  T2 Slug#24                  hp     75 tgt Slug#23                  d   229 act -
+  T2 Slug#26                  hp    149 tgt Crab#3                   d  1315 act -
+DEAD T1 Crab#1 eliminated by Crab#2
+DEAD T2 Crab#6 eliminated by Crab#11
+DEAD T2 Crab#10 eliminated by Slug#25
+DEAD T1 Crab#11 eliminated by Crab#6
+DEAD T1 Slug#25 eliminated by Crab#10
+DEAD T2 Slug#24 eliminated by Crab#9
+DEAD T1 Crab#9 eliminated by Slug#24
+DEAD T1 Slug#23 eliminated by Slug#24
+DEAD T2 Slug#26 eliminated by Slug#23
+DEAD T1 Crab#3 eliminated by Slug#26
+DEAD T1 Crab#17 eliminated by Slug#24
+DEAD T2 Crab#20 eliminated by Crab#19
+REPORT t=6s alive 4 native-retargets 0 player hp 250
+  T2 Crab#2                   hp     37 tgt Crab#19                  d   796 act Crab_Melee_R
+  T1 Crab#7                   hp     37 tgt Crab#2                   d  2188 act -
+  T1 Crab#19                  hp     37 tgt Crab#20                  d   252 act Crab_Melee_L
+  T1 Blocker Crab#21          hp    112 tgt Crab#2                   d  4388 act -
+DEAD T1 Crab#19 eliminated by Crab#2
+DEAD T2 Crab#2 eliminated by Crab#7
+REPORT t=9s alive 2 native-retargets 0 player hp 250
+  T1 Crab#7                   hp     37 tgt Crab#2                   d   475 act -
+  T1 Blocker Crab#21          hp    112 tgt Crab#2                   d   368 act -
+REPORT t=12s alive 2 native-retargets 0 player hp 250
+  T1 Crab#7                   hp     37 tgt none                     d    -1 act -
+  T1 Blocker Crab#21          hp    112 tgt none                     d    -1 act -
+REPORT t=13s alive 2 native-retargets 0 player hp 250
+  T1 Crab#7                   hp     37 tgt none                     d    -1 act -
+  T1 Blocker Crab#21          hp    112 tgt none                     d    -1 act -
+SUMMARY after 13 s: deaths T1 12, T2 13 | kills by other team 24, by own team 0, self 1, unknown 0
+SUMMARY targets: 21 enemy samples, targeting the player 0, no target 4 (native mod)
+DONE team 1 won (2 left)

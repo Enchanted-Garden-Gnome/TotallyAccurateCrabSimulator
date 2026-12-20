@@ -1,0 +1,30 @@
+ready after 2 tries
+console: t.MaxFPS 0
+island 1, dilation now 10.00, enemies 5
+DIAG 0.5s dil 10.00 match 3 enemies alive 25 objs 25 elims 0 z [400 83 33 29]
+DIAG 1.0s dil 10.00 match 3 enemies alive 19 objs 25 elims 0 z [x0 x0 x536 x560]
+DIAG 1.5s dil 10.00 match 3 enemies alive 14 objs 25 elims 0 z [x0 x0 x0 x0]
+DIAG 2.0s dil 10.00 match 3 enemies alive 14 objs 25 elims 0 z [x0 x0 x0 x0]
+DIAG 2.5s dil 10.00 match 3 enemies alive 14 objs 25 elims 0 z [x0 x0 x0 x0]
+DIAG 3.0s dil 10.00 match 3 enemies alive 14 objs 25 elims 0 z [x0 x0 x0 x0]
+DIAG 3.5s dil 10.00 match 3 enemies alive 14 objs 25 elims 0 z [x0 x0 x0 x0]
+DIAG 4.0s dil 10.00 match 3 enemies alive 14 objs 25 elims 0 z [x0 x0 x0 x0]
+DIAG 4.5s dil 10.00 match 3 enemies alive 14 objs 25 elims 0 z [x0 x0 x0 x0]
+DIAG 5.0s dil 10.00 match 3 enemies alive 14 objs 25 elims 0 z [x0 x0 x0 x0]
+DIAG 5.5s dil 10.00 match 3 enemies alive 14 objs 25 elims 0 z [x0 x0 x0 x0]
+DIAG 6.0s dil 10.00 match 3 enemies alive 14 objs 25 elims 0 z [x0 x0 x0 x0]
+DIAG 6.5s dil 10.00 match 3 enemies alive 14 objs 25 elims 0 z [x0 x0 x0 x0]
+DIAG 7.0s dil 10.00 match 3 enemies alive 14 objs 25 elims 0 z [x0 x0 x0 x0]
+DIAG 7.5s dil 10.00 match 3 enemies alive 14 objs 25 elims 0 z [x0 x0 x0 x0]
+START dilation 10
+DIAG 8.0s dil 10.00 match 3 enemies alive 14 objs 25 elims 0 z [x0 x0 x0 x0]
+SAMPLE wall 5 game 53.98 real 5.40 dt 0.0137 enemies 14 hp 250 island 1 dil 10.00 match 3 timeLeft 0
+SAMPLE wall 10 game 104.02 real 10.40 dt 0.0267 enemies 14 hp 250 island 1 dil 10.00 match 3 timeLeft 0
+SAMPLE wall 15 game 154.03 real 15.40 dt 0.0258 enemies 14 hp 250 island 1 dil 10.00 match 3 timeLeft 0
+SAMPLE wall 20 game 204.06 real 20.41 dt 0.0189 enemies 14 hp 250 island 1 dil 10.00 match 3 timeLeft 0
+SAMPLE wall 25 game 254.09 real 25.41 dt 0.0482 enemies 14 hp 250 island 1 dil 10.00 match 3 timeLeft 0
+SAMPLE wall 30 game 304.15 real 30.42 dt 0.0210 enemies 14 hp 250 island 1 dil 10.00 match 3 timeLeft 0
+SAMPLE wall 35 game 354.15 real 35.42 dt 0.0272 enemies 14 hp 250 island 1 dil 10.00 match 3 timeLeft 0
+SAMPLE wall 40 game 404.19 real 40.42 dt 0.0158 enemies 14 hp 250 island 1 dil 10.00 match 3 timeLeft 0
+RESULT dilation 10 wall 40 s game 404.2 s engine-real 40.4 s speed 10.10x real-per-wall 1.01
+DONE 10.10

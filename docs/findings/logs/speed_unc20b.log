@@ -1,0 +1,12 @@
+ready after 1 tries
+console: t.MaxFPS 0
+island 1, dilation now 20.00, enemies 6
+START dilation 20
+SAMPLE wall 5 game 13.72 real 5.53 dt 0.0006 enemies 0 hp 250 island 1 dil 1.00 match 4 timeLeft 0
+SAMPLE wall 10 game 19.32 real 10.54 dt 0.0005 enemies 0 hp 250 island 1 dil 1.00 match 4 timeLeft 0
+SAMPLE wall 15 game 25.13 real 15.54 dt 0.0005 enemies 0 hp 250 island 1 dil 1.00 match 4 timeLeft 0
+SAMPLE wall 20 game 30.94 real 20.54 dt 0.0005 enemies 0 hp 250 island 1 dil 1.00 match 4 timeLeft 0
+SAMPLE wall 25 game 36.75 real 25.54 dt 0.0006 enemies 0 hp 250 island 1 dil 1.00 match 4 timeLeft 0
+SAMPLE wall 30 game 42.57 real 30.54 dt 0.0005 enemies 0 hp 250 island 1 dil 1.00 match 4 timeLeft 0
+RESULT dilation 20 wall 30 s game 42.6 s engine-real 30.5 s speed 1.42x real-per-wall 1.02
+DONE 1.42

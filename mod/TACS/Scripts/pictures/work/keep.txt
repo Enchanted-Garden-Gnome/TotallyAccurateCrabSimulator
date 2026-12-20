@@ -1,0 +1,1 @@
+This folder holds pictures your game makes (see pictures.lua). Nothing in it is shipped.

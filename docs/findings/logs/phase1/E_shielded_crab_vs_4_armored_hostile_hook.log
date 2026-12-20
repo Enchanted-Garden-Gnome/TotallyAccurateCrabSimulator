@@ -1,0 +1,34 @@
+ready after 1 tries
+ARMY spawned 5 enemies
+START native teams in lobby (max 60 s, stalemate after 20 s without damage)
+BUFF Crab -> 1 (now 1)
+JOIN team 1 Crab#1 hp 30
+BUFF Crab -> 2 (now 2)
+JOIN team 2 Crab#2 hp 15
+BUFF Crab -> 2 (now 2)
+JOIN team 2 Crab#3 hp 15
+BUFF Crab -> 2 (now 2)
+JOIN team 2 Crab#4 hp 15
+BUFF Crab -> 2 (now 2)
+JOIN team 2 Crab#5 hp 15
+REPORT t=0s alive 5 native-retargets 0 player hp 250
+  T1 Crab#1                   hp     30 buff 1 tgt Crab#2                   d   162 act Crab_Melee_L
+  T2 Crab#2                   hp     15 buff 2 tgt Crab#1                   d   162 act Crab_Melee_R
+  T2 Crab#3                   hp     15 buff 2 tgt Crab#1                   d   148 act Crab_Melee_R
+  T2 Crab#4                   hp     15 buff 2 tgt Crab#1                   d   425 act Crab_Melee_R
+  T2 Crab#5                   hp     15 buff 2 tgt Crab#1                   d   466 act -
+DEAD T1 Crab#1 eliminated by Crab#4
+REPORT t=3s alive 4 native-retargets 0 player hp 250
+  T2 Crab#2                   hp     15 buff 2 tgt none                     d    -1 act -
+  T2 Crab#3                   hp     15 buff 2 tgt none                     d    -1 act -
+  T2 Crab#4                   hp     15 buff 2 tgt none                     d    -1 act -
+  T2 Crab#5                   hp     15 buff 2 tgt none                     d    -1 act -
+REPORT t=5s alive 4 native-retargets 0 player hp 250
+  T2 Crab#2                   hp     15 buff 2 tgt none                     d    -1 act -
+  T2 Crab#3                   hp     15 buff 2 tgt none                     d    -1 act -
+  T2 Crab#4                   hp     15 buff 2 tgt none                     d    -1 act -
+  T2 Crab#5                   hp     15 buff 2 tgt none                     d    -1 act -
+SUMMARY after 5 s: deaths T1 1, T2 0 | kills by other team 1, by own team 0, self 0, unknown 0
+SUMMARY targets: 8 enemy samples, targeting the player 0, no target 8 (native mod)
+SUMMARY movement: 5 enemies moved 212 units on average (horizontal) in arena lobby
+DONE team 2 won (4 left)

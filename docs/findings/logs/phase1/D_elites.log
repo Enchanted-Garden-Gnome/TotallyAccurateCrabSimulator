@@ -1,0 +1,41 @@
+ready after 1 tries
+ARMY spawned 2 enemies
+START native teams in lobby (max 120 s, stalemate after 20 s without damage)
+JOIN team 2 Elite Lightning Crab#1 hp 540
+JOIN team 1 Elite Fire Crab#2 hp 675
+REPORT t=0s alive 2 native-retargets 0 player hp 250
+  T2 Elite Lightning Crab#1   hp    540 tgt Elite Fire Crab#2        d   482 act EliteLightningCrab_Melee
+  T1 Elite Fire Crab#2        hp    675 tgt Elite Lightning Crab#1   d   482 act EliteFireCrab_Melee
+REPORT t=3s alive 2 native-retargets 0 player hp 250
+  T2 Elite Lightning Crab#1   hp    540 tgt Elite Fire Crab#2        d   129 act -
+  T1 Elite Fire Crab#2        hp    567 tgt Elite Lightning Crab#1   d   129 act -
+REPORT t=6s alive 2 native-retargets 0 player hp 250
+  T2 Elite Lightning Crab#1   hp    540 tgt Elite Fire Crab#2        d   280 act -
+  T1 Elite Fire Crab#2        hp    454 tgt Elite Lightning Crab#1   d   280 act -
+REPORT t=9s alive 2 native-retargets 0 player hp 250
+  T2 Elite Lightning Crab#1   hp    523 tgt Elite Fire Crab#2        d   131 act -
+  T1 Elite Fire Crab#2        hp    454 tgt Elite Lightning Crab#1   d   131 act -
+REPORT t=12s alive 2 native-retargets 0 player hp 250
+  T2 Elite Lightning Crab#1   hp    523 tgt Elite Fire Crab#2        d   257 act EliteLightningCrab_Arc
+  T1 Elite Fire Crab#2        hp    319 tgt Elite Lightning Crab#1   d   257 act -
+REPORT t=15s alive 2 native-retargets 0 player hp 250
+  T2 Elite Lightning Crab#1   hp    523 tgt Elite Fire Crab#2        d   110 act -
+  T1 Elite Fire Crab#2        hp    289 tgt Elite Lightning Crab#1   d   110 act -
+REPORT t=18s alive 2 native-retargets 0 player hp 250
+  T2 Elite Lightning Crab#1   hp    523 tgt Elite Fire Crab#2        d   163 act EliteLightningCrab_Circle
+  T1 Elite Fire Crab#2        hp    289 tgt Elite Lightning Crab#1   d   163 act -
+REPORT t=21s alive 2 native-retargets 0 player hp 250
+  T2 Elite Lightning Crab#1   hp    508 tgt Elite Fire Crab#2        d   371 act -
+  T1 Elite Fire Crab#2        hp    229 tgt Elite Lightning Crab#1   d   371 act EliteFireCrab_FireWeapon
+REPORT t=24s alive 2 native-retargets 0 player hp 250
+  T2 Elite Lightning Crab#1   hp    168 tgt Elite Fire Crab#2        d   130 act -
+  T1 Elite Fire Crab#2        hp    229 tgt Elite Lightning Crab#1   d   130 act EliteFireCrab_FireWeapon
+DEAD T2 Elite Lightning Crab#1 eliminated by Elite Fire Crab#2
+REPORT t=27s alive 1 native-retargets 0 player hp 250
+  T1 Elite Fire Crab#2        hp    229 tgt none                     d    -1 act -
+REPORT t=29s alive 1 native-retargets 0 player hp 250
+  T1 Elite Fire Crab#2        hp    229 tgt none                     d    -1 act -
+SUMMARY after 29 s: deaths T1 0, T2 1 | kills by other team 1, by own team 0, self 0, unknown 0
+SUMMARY targets: 18 enemy samples, targeting the player 0, no target 2 (native mod)
+SUMMARY movement: 2 enemies moved 2793 units on average (horizontal) in arena lobby
+DONE team 1 won (1 left)

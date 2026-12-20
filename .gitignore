@@ -1,0 +1,23 @@
+# Test output and save-game backups written by the runners
+out/
+backup/
+# Local notes, never published
+docs/local/
+__pycache__/
+.venv/
+Thumbs.db
+.vscode/
+
+*.stackdump
+
+# Pictures the game makes in an install (only the empty folders are shipped)
+mod/TACS/Scripts/pictures/**
+!mod/TACS/Scripts/pictures/*/
+!mod/TACS/Scripts/pictures/*/keep.txt
+
+# What the game writes next to the scripts in an install (only the empty saves folder is shipped)
+mod/TACS/Scripts/saves/*
+!mod/TACS/Scripts/saves/keep.txt
+mod/TACS/Scripts/settings.txt
+# Native build output, if a build folder is ever put inside the repository
+build/

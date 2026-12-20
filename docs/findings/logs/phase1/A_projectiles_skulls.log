@@ -1,0 +1,141 @@
+ready after 1 tries
+ARMY spawned 10 enemies
+START native teams in lobby (max 120 s, stalemate after 20 s without damage)
+JOIN team 1 Skull#1 hp 75
+JOIN team 1 Skull#2 hp 75
+JOIN team 1 Skull#3 hp 75
+JOIN team 1 Skull#4 hp 75
+JOIN team 1 Skull#5 hp 75
+JOIN team 2 Fire Skull#6 hp 250
+JOIN team 2 Fire Skull#7 hp 250
+JOIN team 2 Fire Skull#8 hp 250
+JOIN team 2 Fire Skull#9 hp 250
+JOIN team 2 Fire Skull#10 hp 250
+REPORT t=0s alive 10 native-retargets 0 player hp 250
+  T1 Skull#1                  hp     75 tgt Fire Skull#6             d  2713 act -
+  T1 Skull#2                  hp     75 tgt Fire Skull#7             d  3569 act -
+  T1 Skull#3                  hp     75 tgt Fire Skull#8             d  1892 act -
+  T1 Skull#4                  hp     75 tgt Fire Skull#9             d   378 act -
+  T1 Skull#5                  hp     75 tgt Fire Skull#10            d  1299 act -
+  T2 Fire Skull#6             hp    250 tgt Skull#1                  d  2713 act -
+  T2 Fire Skull#7             hp    250 tgt Skull#2                  d  3569 act -
+  T2 Fire Skull#8             hp    250 tgt Skull#3                  d  1892 act -
+  T2 Fire Skull#9             hp    250 tgt Skull#4                  d   378 act -
+  T2 Fire Skull#10            hp    250 tgt Skull#5                  d  1299 act FireSkull_Single
+REPORT t=3s alive 10 native-retargets 0 player hp 250
+  T1 Skull#1                  hp     75 tgt Fire Skull#10            d  1775 act -
+  T1 Skull#2                  hp     75 tgt Fire Skull#10            d  1322 act -
+  T1 Skull#3                  hp     75 tgt Fire Skull#6             d  1462 act -
+  T1 Skull#4                  hp     75 tgt Fire Skull#6             d  1835 act -
+  T1 Skull#5                  hp     32 tgt Fire Skull#8             d  1690 act -
+  T2 Fire Skull#6             hp    250 tgt Skull#4                  d  1835 act FireSkull_Fan
+  T2 Fire Skull#7             hp    250 tgt Skull#3                  d   912 act -
+  T2 Fire Skull#8             hp    250 tgt Skull#4                  d  2678 act -
+  T2 Fire Skull#9             hp    250 tgt Skull#3                  d  1639 act -
+  T2 Fire Skull#10            hp    250 tgt Skull#5                  d  2483 act -
+REPORT t=6s alive 10 native-retargets 0 player hp 250
+  T1 Skull#1                  hp     75 tgt Fire Skull#10            d   977 act Skull_Triple
+  T1 Skull#2                  hp     60 tgt Fire Skull#8             d   732 act Skull_Triple
+  T1 Skull#3                  hp      8 tgt Fire Skull#7             d  1899 act Skull_Triple
+  T1 Skull#4                  hp     75 tgt Fire Skull#9             d  1828 act Skull_Triple
+  T1 Skull#5                  hp      5 tgt Fire Skull#8             d   772 act -
+  T2 Fire Skull#6             hp    250 tgt Skull#2                  d  1634 act -
+  T2 Fire Skull#7             hp    165 tgt Skull#3                  d  1899 act -
+  T2 Fire Skull#8             hp    250 tgt Skull#2                  d   732 act FireSkull_Fan
+  T2 Fire Skull#9             hp    230 tgt Skull#3                  d  1407 act -
+  T2 Fire Skull#10            hp    250 tgt Skull#1                  d   977 act -
+DEAD T1 Skull#3 eliminated by Fire Skull#9
+DEAD T1 Skull#2 eliminated by Fire Skull#7
+REPORT t=9s alive 8 native-retargets 0 player hp 250
+  T1 Skull#1                  hp     75 tgt Fire Skull#7             d   400 act -
+  T1 Skull#4                  hp     75 tgt Fire Skull#6             d  1765 act -
+  T1 Skull#5                  hp      2 tgt Fire Skull#9             d  1984 act -
+  T2 Fire Skull#6             hp    250 tgt Skull#4                  d  1765 act -
+  T2 Fire Skull#7             hp    165 tgt Skull#2                  d  1064 act FireSkull_Fan
+  T2 Fire Skull#8             hp    192 tgt Skull#2                  d  1711 act -
+  T2 Fire Skull#9             hp    131 tgt Skull#2                  d  1186 act -
+  T2 Fire Skull#10            hp    250 tgt Skull#2                  d  1272 act -
+REPORT t=12s alive 7 native-retargets 0 player hp 250
+  T1 Skull#4                  hp     75 tgt Fire Skull#6             d  1594 act Skull_Triple
+  T1 Skull#5                  hp      2 tgt Fire Skull#10            d  1270 act Skull_Triple
+  T2 Fire Skull#6             hp    250 tgt Skull#4                  d  1594 act -
+  T2 Fire Skull#7             hp    165 tgt Skull#1                  d   754 act -
+  T2 Fire Skull#8             hp    192 tgt Skull#5                  d  2085 act -
+  T2 Fire Skull#9             hp    131 tgt Skull#5                  d   622 act FireSkull_Single
+  T2 Fire Skull#10            hp    250 tgt Skull#1                  d  1178 act FireSkull_Fan
+DEAD T1 Skull#1 eliminated by Fire Skull#7
+DEAD T1 Skull#5 eliminated by Fire Skull#9
+REPORT t=15s alive 6 native-retargets 0 player hp 250
+  T1 Skull#4                  hp     75 tgt Fire Skull#6             d  1383 act -
+  T2 Fire Skull#6             hp    173 tgt Skull#4                  d  1383 act -
+  T2 Fire Skull#7             hp    165 tgt Skull#4                  d  2715 act -
+  T2 Fire Skull#8             hp    192 tgt Skull#4                  d  1663 act -
+  T2 Fire Skull#9             hp    131 tgt Skull#4                  d  1709 act -
+  T2 Fire Skull#10            hp    250 tgt Skull#4                  d  2666 act -
+REPORT t=18s alive 6 native-retargets 0 player hp 250
+  T1 Skull#4                  hp     75 tgt Fire Skull#6             d   780 act Skull_Triple
+  T2 Fire Skull#6             hp    173 tgt Skull#4                  d   780 act -
+  T2 Fire Skull#7             hp    165 tgt Skull#4                  d  4600 act -
+  T2 Fire Skull#8             hp    192 tgt Skull#4                  d  2590 act -
+  T2 Fire Skull#9             hp    131 tgt Skull#4                  d   598 act -
+  T2 Fire Skull#10            hp    250 tgt Skull#4                  d  3963 act -
+REPORT t=21s alive 6 native-retargets 0 player hp 250
+  T1 Skull#4                  hp     75 tgt Fire Skull#6             d  1769 act -
+  T2 Fire Skull#6             hp    138 tgt Skull#4                  d  1769 act FireSkull_Fan
+  T2 Fire Skull#7             hp    165 tgt Skull#4                  d  4330 act -
+  T2 Fire Skull#8             hp    192 tgt Skull#4                  d  2235 act -
+  T2 Fire Skull#9             hp    131 tgt Skull#4                  d  1004 act -
+  T2 Fire Skull#10            hp    250 tgt Skull#4                  d  3971 act -
+REPORT t=24s alive 6 native-retargets 0 player hp 250
+  T1 Skull#4                  hp     75 tgt Fire Skull#9             d   433 act -
+  T2 Fire Skull#6             hp    138 tgt Skull#4                  d  2019 act -
+  T2 Fire Skull#7             hp    165 tgt Skull#4                  d  3701 act -
+  T2 Fire Skull#8             hp    192 tgt Skull#4                  d  2108 act FireSkull_Single
+  T2 Fire Skull#9             hp    131 tgt Skull#4                  d   433 act FireSkull_Fan
+  T2 Fire Skull#10            hp    250 tgt Skull#4                  d  2545 act -
+REPORT t=27s alive 6 native-retargets 0 player hp 250
+  T1 Skull#4                  hp     75 tgt Fire Skull#10            d   901 act Skull_Triple
+  T2 Fire Skull#6             hp    138 tgt Skull#4                  d  2327 act -
+  T2 Fire Skull#7             hp    165 tgt Skull#4                  d  4452 act -
+  T2 Fire Skull#8             hp    192 tgt Skull#4                  d  2136 act -
+  T2 Fire Skull#9             hp    131 tgt Skull#4                  d  1601 act -
+  T2 Fire Skull#10            hp    250 tgt Skull#4                  d   901 act FireSkull_Single
+REPORT t=30s alive 6 native-retargets 0 player hp 250
+  T1 Skull#4                  hp     75 tgt Fire Skull#10            d   663 act -
+  T2 Fire Skull#6             hp    138 tgt Skull#4                  d  1481 act -
+  T2 Fire Skull#7             hp    165 tgt Skull#4                  d  1972 act -
+  T2 Fire Skull#8             hp    192 tgt Skull#4                  d  2104 act -
+  T2 Fire Skull#9             hp    131 tgt Skull#4                  d   482 act FireSkull_Fan
+  T2 Fire Skull#10            hp    250 tgt Skull#4                  d   663 act -
+REPORT t=33s alive 6 native-retargets 0 player hp 250
+  T1 Skull#4                  hp     75 tgt Fire Skull#10            d  1191 act Skull_Triple
+  T2 Fire Skull#6             hp    138 tgt Skull#4                  d  3314 act -
+  T2 Fire Skull#7             hp    165 tgt Skull#4                  d  3615 act -
+  T2 Fire Skull#8             hp    192 tgt Skull#4                  d  3003 act -
+  T2 Fire Skull#9             hp    131 tgt Skull#4                  d  2543 act FireSkull_Fan
+  T2 Fire Skull#10            hp    250 tgt Skull#4                  d  1191 act FireSkull_Fan
+REPORT t=36s alive 6 native-retargets 0 player hp 250
+  T1 Skull#4                  hp     75 tgt Fire Skull#10            d   438 act -
+  T2 Fire Skull#6             hp    138 tgt Skull#4                  d  2132 act FireSkull_Fan
+  T2 Fire Skull#7             hp    165 tgt Skull#4                  d  2125 act -
+  T2 Fire Skull#8             hp    192 tgt Skull#4                  d  1144 act FireSkull_Fan
+  T2 Fire Skull#9             hp    131 tgt Skull#4                  d  1245 act -
+  T2 Fire Skull#10            hp    250 tgt Skull#4                  d   438 act -
+REPORT t=39s alive 6 native-retargets 0 player hp 250
+  T1 Skull#4                  hp     75 tgt Fire Skull#8             d  1357 act Skull_Triple
+  T2 Fire Skull#6             hp    138 tgt Skull#4                  d  3270 act -
+  T2 Fire Skull#7             hp    165 tgt Skull#4                  d  2118 act -
+  T2 Fire Skull#8             hp    192 tgt Skull#4                  d  1357 act -
+  T2 Fire Skull#9             hp    131 tgt Skull#4                  d  3527 act -
+  T2 Fire Skull#10            hp    250 tgt Skull#4                  d  3008 act -
+REPORT t=39s alive 6 native-retargets 0 player hp 250
+  T1 Skull#4                  hp     75 tgt Fire Skull#8             d  1472 act Skull_Triple
+  T2 Fire Skull#6             hp    138 tgt Skull#4                  d  3351 act -
+  T2 Fire Skull#7             hp    165 tgt Skull#4                  d  2252 act -
+  T2 Fire Skull#8             hp    192 tgt Skull#4                  d  1472 act -
+  T2 Fire Skull#9             hp    131 tgt Skull#4                  d  3589 act -
+  T2 Fire Skull#10            hp    250 tgt Skull#4                  d  3081 act -
+SUMMARY after 39 s: deaths T1 4, T2 0 | kills by other team 4, by own team 0, self 0, unknown 0
+SUMMARY targets: 95 enemy samples, targeting the player 0, no target 0 (native mod)
+SUMMARY movement: 10 enemies moved 1413 units on average (horizontal) in arena lobby
+DONE stalemate: no damage for 20 s

@@ -1,0 +1,59 @@
+ready after 1 tries
+ARMY spawned 8 enemies
+START native teams in lobby (max 120 s, stalemate after 20 s without damage)
+JOIN team 2 Minigun Crab#1 hp 200
+JOIN team 2 Minigun Crab#2 hp 200
+JOIN team 2 Minigun Crab#3 hp 200
+JOIN team 2 Minigun Crab#4 hp 200
+JOIN team 1 Shotgun Crab#5 hp 200
+JOIN team 1 Shotgun Crab#6 hp 200
+JOIN team 1 Shotgun Crab#7 hp 200
+JOIN team 1 Shotgun Crab#8 hp 200
+REPORT t=0s alive 8 native-retargets 0 player hp 250
+  T2 Minigun Crab#1           hp    200 tgt Shotgun Crab#5           d  1366 act -
+  T2 Minigun Crab#2           hp    200 tgt Shotgun Crab#6           d  3002 act -
+  T2 Minigun Crab#3           hp    200 tgt Shotgun Crab#7           d  3002 act -
+  T2 Minigun Crab#4           hp    200 tgt Shotgun Crab#8           d  2713 act MinigunCrab_FireWeapon
+  T1 Shotgun Crab#5           hp    200 tgt Minigun Crab#1           d  1366 act -
+  T1 Shotgun Crab#6           hp    200 tgt Minigun Crab#2           d  3002 act -
+  T1 Shotgun Crab#7           hp    200 tgt Minigun Crab#3           d  3002 act -
+  T1 Shotgun Crab#8           hp    200 tgt Minigun Crab#4           d  2713 act ShotgunCrab_FireWeapon
+DEAD T1 Shotgun Crab#8 eliminated by Minigun Crab#4
+REPORT t=3s alive 7 native-retargets 0 player hp 250
+  T2 Minigun Crab#1           hp    200 tgt Shotgun Crab#5           d   320 act -
+  T2 Minigun Crab#2           hp    200 tgt Shotgun Crab#6           d  3997 act -
+  T2 Minigun Crab#3           hp    200 tgt Shotgun Crab#7           d  1894 act -
+  T2 Minigun Crab#4           hp    200 tgt Shotgun Crab#8           d  1939 act MinigunCrab_FireWeapon
+  T1 Shotgun Crab#5           hp    200 tgt Minigun Crab#1           d   320 act -
+  T1 Shotgun Crab#6           hp    200 tgt Minigun Crab#1           d   712 act -
+  T1 Shotgun Crab#7           hp    200 tgt Minigun Crab#1           d  1212 act -
+REPORT t=6s alive 7 native-retargets 0 player hp 250
+  T2 Minigun Crab#1           hp    200 tgt Shotgun Crab#5           d   509 act -
+  T2 Minigun Crab#2           hp    200 tgt Shotgun Crab#7           d  4637 act -
+  T2 Minigun Crab#3           hp    200 tgt Shotgun Crab#7           d  1990 act MinigunCrab_FireWeapon
+  T2 Minigun Crab#4           hp    200 tgt Shotgun Crab#7           d  2480 act -
+  T1 Shotgun Crab#5           hp    200 tgt Minigun Crab#1           d   509 act ShotgunCrab_FireWeapon
+  T1 Shotgun Crab#6           hp    200 tgt Minigun Crab#1           d   602 act ShotgunCrab_FireWeapon
+  T1 Shotgun Crab#7           hp    200 tgt Minigun Crab#1           d  1085 act ShotgunCrab_FireWeapon
+DEAD T1 Shotgun Crab#7 eliminated by Minigun Crab#2
+DEAD T1 Shotgun Crab#6 eliminated by Minigun Crab#1
+REPORT t=9s alive 4 native-retargets 0 player hp 250
+  T2 Minigun Crab#1           hp    176 tgt Shotgun Crab#6           d   717 act MinigunCrab_FireWeapon
+  T2 Minigun Crab#2           hp    200 tgt Shotgun Crab#6           d  1408 act MinigunCrab_FireWeapon
+  T2 Minigun Crab#3           hp    200 tgt none                     d    -1 act MinigunCrab_FireWeapon
+  T2 Minigun Crab#4           hp    200 tgt Shotgun Crab#6           d  2775 act -
+DEAD T1 Shotgun Crab#5 eliminated by Minigun Crab#2
+REPORT t=12s alive 4 native-retargets 0 player hp 250
+  T2 Minigun Crab#1           hp    176 tgt none                     d    -1 act -
+  T2 Minigun Crab#2           hp    200 tgt none                     d    -1 act -
+  T2 Minigun Crab#3           hp    200 tgt none                     d    -1 act -
+  T2 Minigun Crab#4           hp    200 tgt none                     d    -1 act MinigunCrab_FireWeapon
+REPORT t=13s alive 4 native-retargets 0 player hp 250
+  T2 Minigun Crab#1           hp    176 tgt none                     d    -1 act -
+  T2 Minigun Crab#2           hp    200 tgt none                     d    -1 act -
+  T2 Minigun Crab#3           hp    200 tgt none                     d    -1 act -
+  T2 Minigun Crab#4           hp    200 tgt none                     d    -1 act -
+SUMMARY after 13 s: deaths T1 4, T2 0 | kills by other team 4, by own team 0, self 0, unknown 0
+SUMMARY targets: 26 enemy samples, targeting the player 0, no target 9 (native mod)
+SUMMARY movement: 8 enemies moved 2940 units on average (horizontal) in arena lobby
+DONE team 2 won (4 left)

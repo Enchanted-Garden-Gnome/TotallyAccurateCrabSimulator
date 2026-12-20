@@ -1,0 +1,69 @@
+ready after 1 tries
+ARMY spawned 6 enemies
+START native teams in lobby (max 120 s, stalemate after 20 s without damage)
+JOIN team 2 Ancient Rock#1 hp 480
+JOIN team 2 Ancient Rock#2 hp 480
+JOIN team 1 Hammer Crab#3 hp 114
+JOIN team 1 Hammer Crab#4 hp 113
+JOIN team 1 Hammer Crab#5 hp 200
+JOIN team 1 Hammer Crab#6 hp 125
+REPORT t=0s alive 6 native-retargets 0 player hp 250
+  T2 Ancient Rock#1           hp    480 tgt Hammer Crab#6            d  2038 act AncientRock_Slam
+  T2 Ancient Rock#2           hp    480 tgt Hammer Crab#6            d  2342 act AncientRock_Slam
+  T1 Hammer Crab#3            hp    114 tgt Ancient Rock#1           d  2440 act HammerCrab_Strike
+  T1 Hammer Crab#4            hp    113 tgt Ancient Rock#1           d  2678 act -
+  T1 Hammer Crab#5            hp    200 tgt Ancient Rock#1           d  1420 act HammerCrab_Strike
+  T1 Hammer Crab#6            hp    125 tgt Ancient Rock#1           d  2038 act -
+REPORT t=3s alive 6 native-retargets 0 player hp 250
+  T2 Ancient Rock#1           hp    480 tgt Hammer Crab#6            d  1372 act -
+  T2 Ancient Rock#2           hp    480 tgt Hammer Crab#6            d  2129 act -
+  T1 Hammer Crab#3            hp    114 tgt Ancient Rock#2           d  1034 act -
+  T1 Hammer Crab#4            hp    113 tgt Ancient Rock#1           d   732 act -
+  T1 Hammer Crab#5            hp    200 tgt Ancient Rock#1           d  1067 act -
+  T1 Hammer Crab#6            hp    125 tgt Ancient Rock#1           d  1372 act -
+REPORT t=6s alive 6 native-retargets 0 player hp 250
+  T2 Ancient Rock#1           hp    480 tgt Hammer Crab#4            d   576 act -
+  T2 Ancient Rock#2           hp    480 tgt Hammer Crab#5            d   198 act -
+  T1 Hammer Crab#3            hp     18 tgt Ancient Rock#2           d   529 act -
+  T1 Hammer Crab#4            hp     54 tgt Ancient Rock#1           d   576 act HammerCrab_Strike
+  T1 Hammer Crab#5            hp    200 tgt Ancient Rock#2           d   198 act -
+  T1 Hammer Crab#6            hp     48 tgt Ancient Rock#1           d  1410 act HammerCrab_Strike
+DEAD T1 Hammer Crab#3 eliminated by Ancient Rock#2
+DEAD T1 Hammer Crab#4 eliminated by Ancient Rock#2
+DEAD T1 Hammer Crab#6 eliminated by Ancient Rock#2
+REPORT t=9s alive 3 native-retargets 0 player hp 250
+  T2 Ancient Rock#1           hp    480 tgt Hammer Crab#5            d  2711 act -
+  T2 Ancient Rock#2           hp    480 tgt Hammer Crab#5            d   270 act -
+  T1 Hammer Crab#5            hp    200 tgt Ancient Rock#2           d   270 act -
+REPORT t=12s alive 3 native-retargets 0 player hp 250
+  T2 Ancient Rock#1           hp    480 tgt Hammer Crab#5            d  4585 act -
+  T2 Ancient Rock#2           hp    480 tgt Hammer Crab#5            d   223 act -
+  T1 Hammer Crab#5            hp    200 tgt Ancient Rock#2           d   223 act -
+REPORT t=15s alive 3 native-retargets 0 player hp 250
+  T2 Ancient Rock#1           hp    480 tgt Hammer Crab#5            d  9080 act -
+  T2 Ancient Rock#2           hp    480 tgt Hammer Crab#5            d   985 act AncientRock_Slam
+  T1 Hammer Crab#5            hp    200 tgt Ancient Rock#2           d   985 act HammerCrab_Strike
+REPORT t=18s alive 3 native-retargets 0 player hp 250
+  T2 Ancient Rock#1           hp    480 tgt Hammer Crab#5            d 15002 act -
+  T2 Ancient Rock#2           hp    480 tgt Hammer Crab#5            d  2656 act AncientRock_Slam
+  T1 Hammer Crab#5            hp    200 tgt Ancient Rock#2           d  2656 act -
+REPORT t=21s alive 3 native-retargets 0 player hp 250
+  T2 Ancient Rock#1           hp    480 tgt Hammer Crab#5            d 10145 act -
+  T2 Ancient Rock#2           hp    480 tgt Hammer Crab#5            d  1043 act -
+  T1 Hammer Crab#5            hp    200 tgt Ancient Rock#2           d  1043 act -
+REPORT t=24s alive 3 native-retargets 0 player hp 250
+  T2 Ancient Rock#1           hp    480 tgt Hammer Crab#5            d  7537 act AncientRock_Strike
+  T2 Ancient Rock#2           hp    480 tgt Hammer Crab#5            d  5158 act AncientRock_Strike
+  T1 Hammer Crab#5            hp    200 tgt Ancient Rock#2           d  5158 act HammerCrab_Strike
+REPORT t=27s alive 3 native-retargets 0 player hp 250
+  T2 Ancient Rock#1           hp    480 tgt Hammer Crab#5            d  3465 act AncientRock_Strike
+  T2 Ancient Rock#2           hp    480 tgt Hammer Crab#5            d  1570 act AncientRock_Strike
+  T1 Hammer Crab#5            hp    200 tgt Ancient Rock#2           d  1570 act -
+REPORT t=27s alive 3 native-retargets 0 player hp 250
+  T2 Ancient Rock#1           hp    480 tgt Hammer Crab#5            d  2860 act AncientRock_Strike
+  T2 Ancient Rock#2           hp    480 tgt Hammer Crab#5            d  1529 act AncientRock_Strike
+  T1 Hammer Crab#5            hp    200 tgt Ancient Rock#2           d  1529 act -
+SUMMARY after 27 s: deaths T1 3, T2 0 | kills by other team 3, by own team 0, self 0, unknown 0
+SUMMARY targets: 36 enemy samples, targeting the player 0, no target 0 (native mod)
+SUMMARY movement: 6 enemies moved 6213 units on average (horizontal) in arena lobby
+DONE stalemate: no damage for 20 s

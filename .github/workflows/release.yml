@@ -1,0 +1,92 @@
+# Checks every push and pull request, and publishes a release when the mod changes on main.
+#
+#   check    every Lua file compiles (Lua 5.4, as in UE4SS) and the prebuilt native part is there
+#   release  on a push to main that changes mod/ or native/: builds TACS.zip (ready to unzip into
+#            ue4ss/Mods) and publishes it as release v<version>.<n>, where <version> comes from
+#            mod/TACS/Scripts/version.lua and <n> is the number of commits on main.
+#
+# The native part is not compiled here (building it needs Epic's private Unreal source): the release ships
+# mod/TACS/dlls/main.dll from the repository, which tools/deploy.sh refreshes from a local native build.
+name: check and release
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lua 5.4
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lua5.4
+      - name: Every Lua file compiles
+        run: |
+          status=0
+          while IFS= read -r -d '' f; do
+            luac5.4 -p "$f" || status=1
+          done < <(find mod tools -name '*.lua' -print0)
+          exit $status
+      - name: The prebuilt native part is there
+        run: test -s mod/TACS/dlls/main.dll
+
+  release:
+    needs: check
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Did the mod change?
+        id: changed
+        run: |
+          if [ "${{ github.event_name }}" = workflow_dispatch ] || [ "$(git rev-list --count HEAD)" = 1 ]; then
+            echo "yes=true" >> "$GITHUB_OUTPUT"
+          elif git diff --quiet HEAD~1 HEAD -- mod native; then
+            echo "yes=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "yes=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Version
+        if: steps.changed.outputs.yes == 'true'
+        id: version
+        run: |
+          base="$(sed -n 's/^return "\([0-9][0-9.]*\).*"/\1/p' mod/TACS/Scripts/version.lua)"
+          [ -n "$base" ] || { echo "no version in mod/TACS/Scripts/version.lua"; exit 1; }
+          version="$base.$(git rev-list --count HEAD)"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          if git ls-remote --exit-code --tags origin "refs/tags/v$version" >/dev/null; then
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Build TACS.zip
+        if: steps.changed.outputs.yes == 'true' && steps.version.outputs.exists != 'true'
+        run: |
+          mkdir -p out/TACS
+          cp -r mod/TACS/Scripts mod/TACS/dlls out/TACS/
+          : > out/TACS/enabled.txt
+          # only the empty folders the game fills in: no settings, saves or pictures from the repository
+          rm -f out/TACS/Scripts/settings.txt
+          find out/TACS/Scripts/saves out/TACS/Scripts/pictures -type f ! -name keep.txt -delete
+          printf -- '-- The mod'"'"'s version (written by the release workflow).\nreturn "%s"\n' "${{ steps.version.outputs.version }}" \
+            > out/TACS/Scripts/version.lua
+          cp LICENSE out/TACS/LICENSE.txt
+          cd out && zip -qr TACS.zip TACS
+      - name: Publish the release
+        if: steps.changed.outputs.yes == 'true' && steps.version.outputs.exists != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v="v${{ steps.version.outputs.version }}"
+          {
+            echo "$(git log -1 --format=%B)"
+            echo
+            echo "**Install:** unzip \`TACS.zip\` into your game's \`ue4ss/Mods\` folder (needs UE4SS 4.0.0)."
+            echo "See the [README](https://github.com/${{ github.repository }}#installing) for the full steps."
+          } > notes.md
+          gh release create "$v" out/TACS.zip --title "$v" --notes-file notes.md --target "${{ github.sha }}"

@@ -1,0 +1,7 @@
+# Line endings: LF in the repository and in checkouts on every system; Windows batch files keep CRLF.
+# (Shell scripts in particular: Git Bash fails on CRLF.)
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.png binary
+*.dll binary

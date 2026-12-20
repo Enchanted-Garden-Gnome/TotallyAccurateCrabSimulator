@@ -1,0 +1,17 @@
+ready after 1 tries
+island 1, dilation now 1.00, enemies 5
+START dilation 1
+SAMPLE wall 5 game 5.40 real 5.53 enemies 15 hp 250 island 1
+SAMPLE wall 10 game 10.40 real 10.53 enemies 9 hp 250 island 1
+SAMPLE wall 15 game 15.41 real 15.54 enemies 8 hp 250 island 1
+SAMPLE wall 20 game 20.41 real 20.54 enemies 8 hp 250 island 1
+SAMPLE wall 25 game 25.42 real 25.55 enemies 8 hp 250 island 1
+SAMPLE wall 30 game 30.43 real 30.55 enemies 8 hp 250 island 1
+SAMPLE wall 35 game 35.43 real 35.56 enemies 8 hp 250 island 1
+SAMPLE wall 40 game 40.44 real 40.57 enemies 8 hp 250 island 1
+SAMPLE wall 45 game 45.44 real 45.57 enemies 8 hp 250 island 1
+SAMPLE wall 50 game 50.45 real 50.58 enemies 8 hp 250 island 1
+SAMPLE wall 55 game 55.46 real 55.58 enemies 8 hp 250 island 1
+SAMPLE wall 60 game 60.46 real 60.59 enemies 8 hp 250 island 1
+RESULT dilation 1 wall 60 s game 60.5 s engine-real 60.6 s speed 1.01x real-per-wall 1.01
+DONE 1.01

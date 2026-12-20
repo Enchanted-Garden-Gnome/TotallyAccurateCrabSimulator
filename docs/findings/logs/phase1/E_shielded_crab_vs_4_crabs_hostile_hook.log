@@ -1,0 +1,27 @@
+ready after 1 tries
+ARMY spawned 5 enemies
+START native teams in lobby (max 60 s, stalemate after 20 s without damage)
+BUFF Crab -> 1 (now 1)
+JOIN team 1 Crab#1 hp 15
+JOIN team 2 Crab#2 hp 15
+JOIN team 2 Crab#3 hp 15
+JOIN team 2 Crab#4 hp 15
+JOIN team 2 Crab#5 hp 15
+REPORT t=0s alive 5 native-retargets 0 player hp 250
+  T1 Crab#1                   hp     15 buff 1 tgt Crab#2                   d   132 act Crab_Melee_R
+  T2 Crab#2                   hp     15 buff 0 tgt Crab#1                   d   132 act Crab_Melee_L
+  T2 Crab#3                   hp     15 buff 0 tgt Crab#1                   d   214 act -
+  T2 Crab#4                   hp     15 buff 0 tgt Crab#1                   d   326 act Crab_Melee_L
+  T2 Crab#5                   hp     15 buff 0 tgt Crab#1                   d   469 act -
+DEAD T2 Crab#2 eliminated by Crab#1
+DEAD T2 Crab#3 eliminated by Crab#1
+DEAD T2 Crab#4 eliminated by Crab#1
+DEAD T2 Crab#5 eliminated by Crab#1
+REPORT t=3s alive 1 native-retargets 0 player hp 250
+  T1 Crab#1                   hp     15 buff 1 tgt none                     d    -1 act -
+REPORT t=5s alive 1 native-retargets 0 player hp 250
+  T1 Crab#1                   hp     15 buff 1 tgt none                     d    -1 act -
+SUMMARY after 5 s: deaths T1 0, T2 4 | kills by other team 4, by own team 0, self 0, unknown 0
+SUMMARY targets: 2 enemy samples, targeting the player 0, no target 2 (native mod)
+SUMMARY movement: 5 enemies moved 18 units on average (horizontal) in arena lobby
+DONE team 1 won (1 left)

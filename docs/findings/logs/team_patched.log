@@ -1,0 +1,220 @@
+ready after 1 tries
+island 1 - waiting 6 s for spawns
+START steering
+JOIN team 1 Crab#40c0 hp 37
+JOIN team 2 Crab#c040 hp 37
+JOIN team 1 Crab#75e0 hp 37
+JOIN team 2 Crab#75e0 hp 37
+JOIN team 1 Crab#60a0 hp 37
+JOIN team 2 Crab#3620 hp 37
+JOIN team 1 Crab#95c0 hp 37
+JOIN team 2 Crab#f560 hp 37
+JOIN team 1 Crab#eac0 hp 37
+JOIN team 2 Crab#4b60 hp 37
+JOIN team 1 Crab#4b60 hp 75
+JOIN team 2 Crab#20e0 hp 37
+JOIN team 1 Crab#100 hp 37
+JOIN team 2 Crab#3620 hp 37
+JOIN team 1 Crab#e020 hp 37
+JOIN team 2 Crab#6b40 hp 37
+JOIN team 1 Crab#8080 hp 37
+JOIN team 2 Crab#ab00 hp 37
+JOIN team 1 Blocker Crab#4b60 hp 112
+JOIN team 2 Slug#b5a0 hp 75
+JOIN team 1 Slug#20e0 hp 75
+JOIN team 2 Slug#60a0 hp 75
+JOIN team 1 Slug#75e0 hp 75
+JOIN team 2 Slug#2b80 hp 75
+JOIN team 1 Lightning Slug#8080 hp 75
+JOIN team 2 Lightning Slug#a060 hp 75
+JOIN team 1 Lightning Slug#eac0 hp 75
+REPORT t=0s alive 27 native-overwrites-since-last 0 player hp 250
+  T1 Crab#40c0              hp     37 (+0) tgt PLAYER                 d  1347 act -
+  T2 Crab#c040              hp     37 (+0) tgt PLAYER                 d  7645 act -
+  T1 Crab#75e0              hp     37 (+0) tgt PLAYER                 d  7860 act -
+  T2 Crab#75e0              hp     37 (+0) tgt PLAYER                 d  2152 act -
+  T1 Crab#60a0              hp     37 (+0) tgt PLAYER                 d  2693 act -
+  T2 Crab#3620              hp     37 (+0) tgt PLAYER                 d 15080 act -
+  T1 Crab#95c0              hp     37 (+0) tgt PLAYER                 d  7328 act -
+  T2 Crab#f560              hp     37 (+0) tgt PLAYER                 d  8754 act -
+  T1 Crab#eac0              hp     37 (+0) tgt PLAYER                 d 15845 act -
+  T2 Crab#4b60              hp     37 (+0) tgt PLAYER                 d  8824 act -
+  T1 Crab#4b60              hp     75 (+0) tgt PLAYER                 d  8761 act -
+  T2 Crab#20e0              hp     37 (+0) tgt PLAYER                 d  3824 act -
+  T1 Crab#100               hp     37 (+0) tgt PLAYER                 d  7781 act -
+  T2 Crab#3620              hp     37 (+0) tgt PLAYER                 d  4515 act -
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d 18694 act -
+  T2 Crab#6b40              hp     37 (+0) tgt PLAYER                 d 10998 act -
+  T1 Crab#8080              hp     37 (+0) tgt PLAYER                 d 11004 act -
+  T2 Crab#ab00              hp     37 (+0) tgt PLAYER                 d 19053 act -
+  T1 Blocker Crab#4b60      hp    112 (+0) tgt PLAYER                 d  6363 act -
+  T2 Slug#b5a0              hp     75 (+0) tgt PLAYER                 d 12346 act -
+  T1 Slug#20e0              hp     75 (+0) tgt PLAYER                 d  1529 act -
+  T2 Slug#60a0              hp     75 (+0) tgt PLAYER                 d  6864 act -
+  T1 Slug#75e0              hp     75 (+0) tgt PLAYER                 d  8219 act -
+  T2 Slug#2b80              hp     75 (+0) tgt PLAYER                 d  9344 act -
+  T1 Lightning Slug#8080    hp     75 (+0) tgt PLAYER                 d 10903 act -
+  T2 Lightning Slug#a060    hp     75 (+0) tgt PLAYER                 d  1416 act LightningSlug_ProximityExplode
+  T1 Lightning Slug#eac0    hp     75 (+0) tgt PLAYER                 d  6912 act -
+DEAD T2 Lightning Slug#a060 eliminated by Lightning Slug#a060
+DEAD T2 Crab#6b40 eliminated by Crab#8080
+REPORT t=3s alive 23 native-overwrites-since-last 58 player hp 250
+  T1 Crab#40c0              hp     37 (+0) tgt Crab#75e0              d   103 act -
+  T2 Crab#c040              hp     37 (+0) tgt Slug#75e0              d   154 act -
+  T1 Crab#75e0              hp     37 (+0) tgt Crab#f560              d    61 act -
+  T2 Crab#75e0              hp     37 (+0) tgt Crab#40c0              d   103 act -
+  T1 Crab#60a0              hp     37 (+0) tgt Crab#20e0              d   131 act -
+  T2 Crab#3620              hp     37 (+0) tgt Crab#e020              d  3402 act -
+  T1 Crab#95c0              hp     37 (+0) tgt Slug#60a0              d   340 act -
+  T2 Crab#f560              hp     37 (+0) tgt Crab#75e0              d    61 act -
+  T2 Crab#4b60              hp     37 (+0) tgt Crab#4b60              d    66 act -
+  T1 Crab#4b60              hp     75 (+0) tgt Crab#4b60              d    66 act -
+  T2 Crab#20e0              hp     37 (+0) tgt PLAYER                 d  2048 act -
+  T1 Crab#100               hp     37 (+0) tgt Crab#20e0              d   204 act -
+  T2 Crab#3620              hp     37 (+0) tgt Crab#100               d   361 act -
+  T1 Crab#e020              hp     37 (+0) tgt Crab#3620              d  3402 act -
+  T1 Crab#8080              hp     37 (+0) tgt Crab#4b60              d  1296 act -
+  T1 Blocker Crab#4b60      hp    112 (+0) tgt Slug#60a0              d   191 act -
+  T2 Slug#b5a0              hp     75 (+0) tgt Lightning Slug#8080    d  1313 act Slug_ProximityExplode
+  T1 Slug#20e0              hp     75 (+0) tgt Crab#75e0              d   113 act -
+  T2 Slug#60a0              hp     75 (+0) tgt Blocker Crab#4b60      d   191 act -
+  T1 Slug#75e0              hp     75 (+0) tgt Crab#c040              d   154 act -
+  T2 Slug#2b80              hp     75 (+0) tgt Crab#75e0              d   168 act -
+  T1 Lightning Slug#8080    hp     75 (+0) tgt Crab#4b60              d   504 act LightningSlug_ProximityExplode
+  T1 Lightning Slug#eac0    hp     75 (+0) tgt Crab#c040              d   156 act -
+DEAD T1 Crab#eac0 eliminated by Crab#3620
+DEAD T2 Crab#ab00 eliminated by Crab#e020
+DEAD T2 Crab#75e0 eliminated by Crab#40c0
+DEAD T2 Crab#3620 eliminated by Crab#e020
+DEAD T1 Slug#20e0 eliminated by Crab#40c0
+DEAD T2 Crab#4b60 eliminated by Blocker Crab#4b60
+REPORT t=6s alive 11 native-overwrites-since-last 74 player hp 250
+  T2 Crab#c040              hp     37 (+0) tgt Slug#75e0              d   375 act Crab_Melee_L
+  T1 Crab#75e0              hp     15 (-22) tgt Crab#f560              d   154 act Crab_Melee_L
+  T2 Crab#f560              hp     15 (-22) tgt Lightning Slug#eac0    d    68 act -
+  T2 Crab#3620              hp     37 (+0) tgt Slug#75e0              d  5082 act -
+  T1 Crab#e020              hp     37 (+0) tgt Slug#b5a0              d  6910 act -
+  T1 Blocker Crab#4b60      hp    112 (+0) tgt Slug#b5a0              d   744 act -
+  T2 Slug#b5a0              hp     75 (+0) tgt Lightning Slug#8080    d   168 act -
+  T1 Slug#75e0              hp     52 (-22) tgt Crab#f560              d   130 act -
+  T2 Slug#2b80              hp     52 (-22) tgt Lightning Slug#eac0    d   165 act -
+  T1 Lightning Slug#8080    hp     75 (+0) tgt Slug#b5a0              d   168 act -
+  T1 Lightning Slug#eac0    hp     75 (+0) tgt Crab#f560              d    68 act -
+DEAD T1 Crab#40c0 eliminated by Crab#3620
+DEAD T1 Crab#60a0 eliminated by Crab#3620
+DEAD T1 Crab#95c0 eliminated by Blocker Crab#4b60
+DEAD T1 Crab#4b60 eliminated by Slug#60a0
+DEAD T2 Crab#20e0 eliminated by Crab#3620
+DEAD T1 Crab#100 eliminated by Crab#3620
+DEAD T1 Crab#8080 eliminated by Blocker Crab#4b60
+DEAD T2 Slug#60a0 eliminated by Blocker Crab#4b60
+DEAD T2 Crab#c040 eliminated by Slug#2b80
+DEAD T1 Crab#75e0 eliminated by Slug#2b80
+DEAD T2 Crab#f560 eliminated by Slug#2b80
+DEAD T2 Slug#2b80 eliminated by Crab#c040
+DEAD T1 Slug#75e0 eliminated by Lightning Slug#eac0
+DEAD T1 Lightning Slug#eac0 eliminated by Slug#2b80
+DEAD T1 Blocker Crab#4b60 eliminated by Slug#b5a0
+DEAD T2 Slug#b5a0 eliminated by Blocker Crab#4b60
+DEAD T1 Lightning Slug#8080 eliminated by Slug#b5a0
+REPORT t=9s alive 2 native-overwrites-since-last 20 player hp 250
+  T2 Crab#3620              hp     37 (+0) tgt Crab#e020              d   833 act -
+  T1 Crab#e020              hp     37 (+0) tgt Crab#3620              d   833 act -
+REPORT t=12s alive 1 native-overwrites-since-last 3 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt Crab#3620              d    84 act Crab_Melee_R
+DEAD T2 Crab#3620 eliminated by Crab#e020
+REPORT t=15s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d  4646 act -
+REPORT t=18s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   341 act Crab_Melee_R
+REPORT t=21s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   238 act -
+REPORT t=24s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   195 act -
+REPORT t=27s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   128 act -
+REPORT t=30s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   146 act Crab_Melee_L
+REPORT t=33s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d    73 act Crab_Melee_L
+REPORT t=36s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d    71 act -
+REPORT t=39s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   199 act -
+REPORT t=42s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   248 act -
+REPORT t=45s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   289 act Crab_Melee_L
+REPORT t=48s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   200 act Crab_Melee_R
+REPORT t=51s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   124 act -
+REPORT t=54s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   121 act -
+REPORT t=57s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d    70 act -
+REPORT t=60s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   124 act -
+REPORT t=63s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   202 act Crab_Melee_R
+REPORT t=66s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   201 act Crab_Melee_L
+REPORT t=69s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   249 act -
+REPORT t=72s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   155 act -
+REPORT t=75s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   116 act Crab_Melee_R
+REPORT t=78s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   129 act Crab_Melee_R
+REPORT t=81s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d    59 act Crab_Melee_L
+REPORT t=84s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   120 act Crab_Melee_L
+REPORT t=87s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   265 act Crab_Melee_R
+REPORT t=90s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   225 act Crab_Melee_R
+REPORT t=93s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   212 act Crab_Melee_R
+REPORT t=96s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   183 act Crab_Melee_L
+REPORT t=99s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d    87 act Crab_Melee_R
+REPORT t=102s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   109 act Crab_Melee_R
+REPORT t=105s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   122 act Crab_Melee_R
+REPORT t=108s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   123 act Crab_Melee_R
+REPORT t=111s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d    71 act -
+REPORT t=114s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   203 act -
+REPORT t=117s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   170 act Crab_Melee_R
+REPORT t=120s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   155 act Crab_Melee_L
+REPORT t=123s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   113 act -
+REPORT t=126s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   101 act Crab_Melee_R
+REPORT t=129s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d    97 act -
+REPORT t=132s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d    64 act Crab_Melee_L
+REPORT t=135s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   124 act Crab_Melee_L
+REPORT t=138s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   307 act Crab_Melee_R
+REPORT t=141s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   252 act Crab_Melee_R
+REPORT t=144s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   145 act Crab_Melee_R
+REPORT t=147s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   158 act Crab_Melee_L
+REPORT t=150s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   267 act -
+DONE time
+REPORT t=150s alive 1 native-overwrites-since-last 0 player hp 250
+  T1 Crab#e020              hp     37 (+0) tgt PLAYER                 d   100 act Crab_Melee_R

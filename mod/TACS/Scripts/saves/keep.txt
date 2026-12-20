@@ -1,0 +1,1 @@
+This folder holds the battles you save (see saves.lua). Nothing in it is shipped.
