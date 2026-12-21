@@ -92,6 +92,14 @@ function settings.set(key, value, soon)
     end)
 end
 
+-- Puts these keys back at their defaults and saves the file once.
+function settings.reset(keys)
+    for _, key in ipairs(keys) do
+        if SPEC[key] then values[key] = SPEC[key].default end
+    end
+    save()
+end
+
 -- Sets several values ({ key = value }) and saves the file once.
 function settings.setMany(list)
     for key, value in pairs(list) do

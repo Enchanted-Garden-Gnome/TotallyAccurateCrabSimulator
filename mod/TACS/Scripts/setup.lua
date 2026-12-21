@@ -9,8 +9,9 @@
     setup.onLoad).
     Left click on the island places the selected unit for the selected team with the selected buff and
     strength; right click removes the placed unit under the cursor. The Buff menu starts at None every time
-    the screen opens; Strength keeps its last choice (saved in settings.txt). Laid out on a 1920x1080
-    reference; setup.layout gives positions in pixels.
+    the screen opens. Strength and the Rules keep their last choice (saved in settings.txt) when the screen
+    comes back after a battle (Edit armies); a new island starts them back at their defaults
+    (setup.resetChoices). Laid out on a 1920x1080 reference; setup.layout gives positions in pixels.
 --]]
 local ui = require("ui")
 local game = require("game")
@@ -258,6 +259,13 @@ local function build()
 end
 
 function setup.isOpen() return screen ~= nil and screen.root ~= nil and screen.root.widget:IsValid() and screen.root.widget:IsInViewport() end
+
+-- Strength, time limit, battle speed and every challenge modifier back to their defaults (a new island).
+function setup.resetChoices()
+    local keys = { "strengthIsland", "strengthNightmare", "strengthUltraChaos", "strengthImpossible", "timeLimit", "battleSpeed" }
+    for _, m in ipairs(modifiers.list) do keys[#keys + 1] = m.key end
+    settings.reset(keys)
+end
 
 function setup.open()
     local first = units.byCategory("Easy")[1]

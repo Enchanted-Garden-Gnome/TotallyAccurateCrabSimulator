@@ -91,9 +91,9 @@ while [ $(( $(date +%s) - start )) -lt "$TIMEOUT" ]; do
   fi
   n=$(lines PRESS | wc -l)
   if [ "$n" -gt "$presses" ]; then
-    lines PRESS | tail -n $((n - presses)) | sed 's/.*\] PRESS //' | while read -r cmd a1 a2; do
+    lines PRESS | tail -n $((n - presses)) | sed 's/.*\] PRESS //' | while read -r cmd a1 a2 a3; do
       if [ "$MODE" = headless ]; then echo "(headless: PRESS $cmd not sent)"
-      else powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$(cygpath -w "$HERE/press_key.ps1")" "$cmd" "${a1:-}" "${a2:-}" | tee -a "$OUT/skipped.txt"; fi
+      else powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$(cygpath -w "$HERE/press_key.ps1")" "$cmd" "${a1:-}" "${a2:-}" "${a3:-}" | tee -a "$OUT/skipped.txt"; fi
     done
     presses=$n
   fi

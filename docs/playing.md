@@ -46,8 +46,8 @@ building. A unit type that can never have that buff in the game is placed withou
 island number (−10, −1, +1, +10, with no upper limit) and, if you like, **Nightmare**, **Ultra Chaos** and
 **Impossible Mode I**, the difficulty modifiers that change enemy stats. Health, damage, speed, how soon a
 unit attacks, and the reduced damage elites and bosses take once a run loops all match the game. Units can
-have different strengths in the same army; your crab's items and the island never change them. The sandbox
-remembers your last choice.
+have different strengths in the same army; your crab's items and the island never change them. Your choice
+stays when you go back to **Edit armies** after a battle; a new island starts back at island 1.
 
 A unit's buff and strength float above it, for example "ANGERED · I14 NM".
 
@@ -73,7 +73,8 @@ A unit's buff and strength float above it, for example "ANGERED · I14 NM".
     grow stronger with the units' average strength, and are cleared away when the battle ends;
   - **Heavy**, the sandbox's own: every unit walks 25% slower and falls 15% faster.
 
-All rules are saved for next time.
+The rules stay when you go back to **Edit armies** after a battle; a new island starts them back at the
+defaults (no time limit, 1×, no modifiers). Loading a saved battle brings back its own rules.
 
 A few things work in every battle, modifiers or not: enemy blasts (bombs, barrels, explosions) hurt the
 other army but never their own, and slugs and Pufferfish blow themselves up next to the other army, just

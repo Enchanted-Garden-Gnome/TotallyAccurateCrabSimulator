@@ -5,8 +5,8 @@
     runs, time goes at the Rules panel's battle speed, which can be changed or paused during the battle
     (battle.setSpeed, battle.togglePause; back to normal when it ends). A unit counts as dead when it is
     eliminated, gone, or has fallen more than 5000 units below
-    where it started (off the island). When a Resurrecting unit dies while another unit still lives, it comes
-    back as copies, as in the game (3 for Easy, 2 for Medium, 1 for stronger units; half health; they cannot
+    where it started (off the island); a unit that fell off is removed once it counts as dead. When a Resurrecting unit dies while another unit still lives, it comes
+    back as copies (not after falling off), as in the game (3 for Easy, 2 for Medium, 1 for stronger units; half health; they cannot
     resurrect again). The game only does this during a run, so the sandbox spawns them; they are on the same
     team and tracked like any unit (the battle waits for them).
     Units that units spawn (the native part enables this for sandbox units, as in a run) join the battle on
@@ -370,7 +370,8 @@ local function tick(id)
             if dead then
                 log.info("%s %s %s", u.team, u.id, how)
                 u.alive = false
-                if u.buff == RESURRECTING and not u.copy and alive(o) then
+                -- (one that fell off stays dead: its copies would only fall after it)
+                if u.buff == RESURRECTING and not u.copy and how ~= "fell off" and alive(o) then
                     local l = o:K2_GetActorLocation()
                     resurrect(u, { X = l.X, Y = l.Y, Z = l.Z })
                 end
@@ -385,6 +386,11 @@ local function tick(id)
                     if alive(o) then local l = o:K2_GetActorLocation() at = { X = l.X, Y = l.Y, Z = l.Z } end
                     pcall(killFn, { team = u.team, id = u.id, how = how, at = at, kills = u.kills,
                         killer = (k and k ~= u) and { team = k.team, id = k.id, kills = k.kills } or nil })
+                end
+                -- (it would keep falling forever: the game only removes what it eliminated)
+                if how == "fell off" and alive(o) then
+                    o:K2_DestroyActor()
+                    log.info("%s %s removed (fell off)", u.team, u.id)
                 end
             end
         end

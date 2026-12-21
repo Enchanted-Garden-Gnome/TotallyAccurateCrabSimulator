@@ -75,13 +75,23 @@ return function(T)
                         battle.start(function(r3)
                             T.check(r3.winner == nil, "End stops a battle with no winner")
                             army.clear()
-                            -- a unit that falls off the island counts as dead, so the battle still ends
+                            -- a unit that falls off the island counts as dead, so the battle still ends; a Resurrecting
+                            -- one stays dead (no copies), as in the game
                             army.place("red", "Crab", ground(400, 0), 0)
-                            army.place("blue", "Ant", ground(1900, 0), 180)
+                            army.place("blue", "Crab", ground(1900, 0), 180, 5)
                             local units = nil
+                            local fallen = nil
                             battle.start(function(r4)
                                 T.check(r4.winner == "red", "a unit pushed off the island counts as dead (winner " .. tostring(r4.winner) .. ")")
                                 T.check(r4.seconds < 8, string.format("...and the battle ends quickly (%.1f s)", r4.seconds))
+                                local copies = 0
+                                for _, row in pairs(r4.teams.blue) do copies = copies + row.placed end
+                                T.check(copies == 1, "...and a Resurrecting unit that fell off does not come back as copies (" .. copies .. " blue)")
+                                T.later(1000, function()
+                                    local gone = fallen ~= nil and (not fallen:IsValid() or fallen.bActorIsBeingDestroyed == true)
+                                    -- (a destroyed actor stays valid until the next garbage collection)
+                                    T.check(gone, "...and is removed once it counts as dead (no unit left falling)")
+                                end)
                                 army.clear()
                             -- strength: per unit, through labels, layouts, results and Resurrecting copies
                             local strength = T.require("strength")
@@ -89,7 +99,8 @@ return function(T)
                             local function labelTexts()
                                 local out = {}
                                 for _, c in ipairs(FindAllOf("TextRenderComponent") or {}) do
-                                    if c:IsValid() and c:GetOwner():HasAuthority() then out[#out + 1] = c.Text:ToString() end
+                                    local owner = c:IsValid() and c:GetOwner()
+                                    if owner and owner:IsValid() and owner:HasAuthority() then out[#out + 1] = c.Text:ToString() end
                                 end
                                 return out
                             end
@@ -142,6 +153,7 @@ return function(T)
                             end)
                             for _, u in ipairs(army.units()) do
                                 if u.team == "blue" then
+                                    fallen = u.object
                                     local l = u.object:K2_GetActorLocation()
                                     u.object:K2_SetActorLocation({ X = l.X, Y = l.Y, Z = l.Z - 6000 }, false, {}, true)
                                 end

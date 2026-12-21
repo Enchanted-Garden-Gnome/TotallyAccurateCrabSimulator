@@ -33,8 +33,8 @@ return function(T)
     end
     local lobbyLook = FindFirstOf("CrabLM").LightingPresetIndex
 
-    -- Strength menu: +10, +1 and Nightmare give island 12 with Nightmare; two units placed in a row get it; the
-    -- choice is still there after leaving the island and coming back.
+    -- Strength menu: +10, +1 and Nightmare give island 12 with Nightmare; two units placed in a row get it; a
+    -- new island starts back at island 1.
     local function strengthSteps(L, w, h)
         T.check(shownText("Setup", "^STRENGTH: ISLAND 1$") ~= nil, "Strength starts at island 1")
         click(L.strength)
@@ -64,7 +64,7 @@ return function(T)
                                                 click(picker.layout(w, h, T.biome).maps[T.island])
                                                 T.waitFor("the setup screen again", function() return ui.findShown("Setup") end, 40000, function()
                                                     T.later(2000, function()
-                                                        T.check(shownText("Setup", "^STRENGTH: ISLAND 12 · NIGHTMARE$") ~= nil, "back on an island, Strength keeps the last choice")
+                                                        T.check(shownText("Setup", "^STRENGTH: ISLAND 1$") ~= nil, "a new island starts Strength back at island 1")
                                                         click(L.leave)
                                                         T.waitFor("lobby again", function() return game.levelShown("Lobby") and not ui.findShown("Setup") end, 40000, function()
                                                             T.done()

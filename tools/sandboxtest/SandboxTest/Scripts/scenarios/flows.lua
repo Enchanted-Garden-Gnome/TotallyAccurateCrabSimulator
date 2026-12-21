@@ -1,5 +1,6 @@
 -- Input scenario (windowed): the sandbox flows through the installed mod's own state machine: Start with an
--- empty team is refused, Rematch, End, Edit armies, Change island, Leave.
+-- empty team is refused, Rematch, End, Edit armies, Change island, Leave. Strength and the rules stay as they
+-- were after Edit armies and go back to their defaults on a new island.
 return function(T)
     local ui, picker, setup, results, game = T.require("ui"), T.require("picker"), T.require("setup"), T.require("results"), T.require("game")
     local viewport = T.viewport
@@ -25,6 +26,10 @@ return function(T)
     end
     local w, h
     local E, M, R
+    local function fresh()
+        package.loaded.settings = nil
+        return require("settings")
+    end
 
     local function pickArenaC(next_)
         click(picker.layout(w, h, T.biome).maps[T.island])
@@ -53,6 +58,15 @@ return function(T)
             w, h = viewport()
             E, M, R = setup.layout(w, h, "Easy"), setup.layout(w, h, "Medium"), results.layout(w, h)
             pickArenaC(function()
+                -- a strength and a time limit that Edit armies keeps and a new island resets
+                click(E.strength)
+                T.later(1000, function() click(E.strengthItems.plus10) end)
+                T.later(2000, function() click(E.strength) end)
+                T.later(3000, function() click(E.rules) end)
+                T.later(4200, function() click(E.rulesItems["time:600"]) end)
+                T.later(5200, function() click(E.rules) end)
+                T.waitFor("strength and rules set", function()
+                    return shownText("Setup", "^STRENGTH: ISLAND 11$") ~= nil and fresh().get("timeLimit") == 600 end, 15000, function()
                 click(E.tabs.Easy) click(E.units.Crab) click(E.red)
                 for _, p in ipairs({ { 0.38, 0.58 }, { 0.43, 0.63 } }) do moveTo(w * p[1], h * p[2]) T.press("CLICK") end
                 T.waitFor("2 red placed", function() return shownText("Setup", "RED%s+2.-BLUE%s+0") ~= nil end, 20000, function()
@@ -77,6 +91,8 @@ return function(T)
                                                 T.later(1500, function()
                                                     T.check(shownText("Setup", "RED%s+2.-BLUE%s+2") ~= nil, "Edit armies brings back both armies as placed")
                                                     T.check(shownText("Setup", "^BUFF: NONE$") ~= nil, "after Edit armies the Buff menu is back at None")
+                                                    T.check(shownText("Setup", "^STRENGTH: ISLAND 11$") ~= nil and fresh().get("timeLimit") == 600,
+                                                        "after Edit armies, Strength and the time limit are as they were")
                                                     moveTo(w * 0.38, h * 0.58)
                                                     T.pressUntil("RCLICK", "after Edit armies, a right click removes a unit brought back", function()
                                                         return shownText("Setup", "RED%s+1.-BLUE%s+2") ~= nil end, 6000, function()
@@ -88,6 +104,9 @@ return function(T)
                                                             T.later(1500, function()
                                                                 pickArenaC(function()
                                                                     T.check(shownText("Setup", "RED%s+0.-BLUE%s+0") ~= nil, "the new island starts with no units")
+                                                                    T.check(shownText("Setup", "^STRENGTH: ISLAND 1$") ~= nil, "the new island starts Strength back at island 1")
+                                                                    T.check(fresh().get("timeLimit") == 0 and fresh().get("battleSpeed") == 1,
+                                                                        "...and the rules back at their defaults (time limit Off, 1x)")
                                                                     click(E.leave)
                                                                     T.waitFor("lobby", function() return game.levelShown("Lobby") and not ui.findShown("Setup") end, 40000, function()
                                                                         T.later(2000, function()
@@ -109,6 +128,7 @@ return function(T)
                             end)
                         end)
                     end)
+                end)
                 end)
             end)
         end)

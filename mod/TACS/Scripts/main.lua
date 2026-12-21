@@ -33,13 +33,15 @@ local state = "lobby"
 local runId = 0
 local function setState(s) state = s log.info("state: %s", s) end
 
--- On the island: the free camera above the crab, facing the island's middle, and the setup screen.
+-- On arrival on an island: the free camera above the crab, facing the island's middle, and the setup screen
+-- with Strength and the Rules back at their defaults (Edit armies, which keeps them, opens it directly).
 local function enterSetup()
     local crab = game.pawn():K2_GetActorLocation()
     camera.start({ X = crab.X, Y = crab.Y, Z = crab.Z })
     local centre = travel.centre()
     if centre then camera.look(-55, math.deg(math.atan(centre.Y - crab.Y, centre.X - crab.X))) end
     gamehud.hide()
+    setup.resetChoices()
     setup.open()
     setState("setup")
 end

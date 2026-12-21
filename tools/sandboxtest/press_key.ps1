@@ -5,7 +5,8 @@
 #   press_key.ps1 MOVE <x> <y>                       move the mouse to x, y inside the game window's client area
 #   press_key.ps1 DRAGR <dx> <dy>                    hold the right mouse button and move the mouse by dx, dy
 #   press_key.ps1 DRAG <x> <y>                       hold the left mouse button and move the mouse to x, y (client area)
-param([string]$Cmd, [string]$A1, [string]$A2)
+#   press_key.ps1 GLIDE <x> <y> [ms]                  move the mouse smoothly to x, y (client area), default 400 ms
+param([string]$Cmd, [string]$A1, [string]$A2, [string]$A3)
 Add-Type @"
 using System; using System.Runtime.InteropServices;
 public class TACSInput {
@@ -56,5 +57,14 @@ switch ($Cmd) {
                [void][TACSInput]::SetCursorPos([int]($start.X + ($pt.X - $start.X) * $i / 20), [int]($start.Y + ($pt.Y - $start.Y) * $i / 20))
                Start-Sleep -Milliseconds 40 }
              Start-Sleep -Milliseconds 150; [TACSInput]::mouse_event(4, 0, 0, 0, [UIntPtr]::Zero) }
+  "GLIDE"  { Add-Type -AssemblyName System.Windows.Forms
+             $start = [System.Windows.Forms.Cursor]::Position
+             $pt = New-Object TACSInput+POINT; $pt.X = [int]$A1; $pt.Y = [int]$A2
+             [void][TACSInput]::ClientToScreen($p.MainWindowHandle, [ref]$pt)
+             $ms = if ($A3) { [int]$A3 } else { 400 }; $steps = [Math]::Max(2, [int]($ms / 12))
+             for ($i = 1; $i -le $steps; $i++) {
+               $k = $i / $steps; $k = $k * $k * (3 - 2 * $k)
+               [void][TACSInput]::SetCursorPos([int]($start.X + ($pt.X - $start.X) * $k), [int]($start.Y + ($pt.Y - $start.Y) * $k))
+               Start-Sleep -Milliseconds 12 } }
   default  { Tap $Cmd 80 }
 }
