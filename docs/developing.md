@@ -162,6 +162,12 @@ Releases are automatic. `.github/workflows/release.yml` runs on every push and p
    ready to unzip into `ue4ss/Mods`) and publishes it as release `v<version>.<n>`. `<version>` comes from
    `mod/TACS/Scripts/version.lua`; `<n>` is the number of commits on `main`. The release notes are the
    commit message.
+3. **Nexus:** after a new release, it uploads the same `TACS.zip` to the
+   [Nexus Mods page](https://www.nexusmods.com/crabchampions/mods/56) as a new version, archives the previous
+   one, and adds the commit message as the changelog, so write it for players. This uses the repository secret
+   `NEXUSMODS_API_KEY`. If it fails, the GitHub release is still there: check that the version is not already on
+   the Nexus page, then use "Re-run failed jobs" on the workflow run. The page's description and pictures are
+   not touched.
 
 So a release is just: make the change, run the tests that cover it, and push to `main`. For a new minor
 version, change the number in `version.lua`. If you changed the native part, make sure the rebuilt

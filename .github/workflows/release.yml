@@ -4,6 +4,9 @@
 #   release  on a push to main that changes mod/ or native/: builds TACS.zip (ready to unzip into
 #            ue4ss/Mods) and publishes it as release v<version>.<n>, where <version> comes from
 #            mod/TACS/Scripts/version.lua and <n> is the number of commits on main.
+#   nexus    after a new release: uploads the same TACS.zip to the mod's Nexus Mods page as a new version, with
+#            the commit message as its changelog. Needs the repository secret NEXUSMODS_API_KEY. If it fails,
+#            the GitHub release stays; check the Nexus page, then use "Re-run failed jobs".
 #
 # The native part is not compiled here (building it needs Epic's private Unreal source): the release ships
 # mod/TACS/dlls/main.dll from the repository, which tools/deploy.sh refreshes from a local native build.
@@ -39,6 +42,8 @@ jobs:
     needs: check
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.publish.outputs.version }} # (empty when there was nothing new to release)
     steps:
       - uses: actions/checkout@v5
         with:
@@ -78,6 +83,7 @@ jobs:
           cp LICENSE out/TACS/LICENSE.txt
           cd out && zip -qr TACS.zip TACS
       - name: Publish the release
+        id: publish
         if: steps.changed.outputs.yes == 'true' && steps.version.outputs.exists != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
@@ -90,3 +96,45 @@ jobs:
             echo "See the [README](https://github.com/${{ github.repository }}#installing) for the full steps."
           } > notes.md
           gh release create "$v" out/TACS.zip --title "$v" --notes-file notes.md --target "${{ github.sha }}"
+          echo "version=${{ steps.version.outputs.version }}" >> "$GITHUB_OUTPUT"
+
+  nexus:
+    needs: release
+    # (not in forks: they have no key for this mod's page)
+    if: needs.release.outputs.version != '' && github.repository == 'Enchanted-Garden-Gnome/TotallyAccurateCrabSimulator'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      VERSION: ${{ needs.release.outputs.version }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Get the released TACS.zip
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download "v$VERSION" --pattern TACS.zip
+      - name: Changelog
+        id: changelog
+        run: |
+          # the commit message, without its "Co-Authored-By" lines
+          {
+            echo "text<<END_OF_CHANGELOG"
+            git log -1 --format=%B | sed '/^Co-Authored-By:/Id'
+            echo "END_OF_CHANGELOG"
+          } >> "$GITHUB_OUTPUT"
+      # Nexus Mods' own action, pinned to an exact commit because it is given the API key
+      - name: Upload to Nexus Mods
+        uses: Nexus-Mods/upload-action@98532f7670c27cbecc78fae03fa3e278147827e2 # v1.0.0-beta.11
+        with:
+          api_key: ${{ secrets.NEXUSMODS_API_KEY }}
+          # https://www.nexusmods.com/crabchampions/mods/56 (both numbers: its Files tab, "Advanced")
+          file_id: "8656119"
+          mod_id: "24773371363384"
+          filename: TACS.zip
+          version: ${{ needs.release.outputs.version }}
+          display_name: Totally Accurate Crab Simulator
+          description: Unzip into Binaries/Win64/ue4ss/Mods so you get ue4ss/Mods/TACS. Needs UE4SS 4.0.0.
+          category: main
+          archive_existing_version: true
+          update_mod_version: true
+          changelog: ${{ steps.changelog.outputs.text }}
